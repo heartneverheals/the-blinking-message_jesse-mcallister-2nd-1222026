@@ -1,0 +1,30 @@
+{
+    "name": "The Blinking Message_Jesse Mcallister 2nd 12/2/2026",
+    "description": "",
+    "dependencies": {
+        "core": "*",
+        "radio": "*",
+        "microphone": "*",
+        "audio-recording": "*",
+        "pxt-sonar": "github:microsoft/pxt-sonar#v0.0.6",
+        "microturtle": "github:microsoft/pxt-microturtle#v0.0.10",
+        "gamerbit": "github:sparkfun/pxt-gamer-bit#v0.0.9",
+        "radio-broadcast": "*"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "9.0.12",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "blocksprj"
+}
